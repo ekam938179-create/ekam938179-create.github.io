@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ekam938179-create.github.io/careerkit/sitemap.xml
+Sitemap: https://ekam938179-create.github.io/sitemap.xml
